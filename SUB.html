@@ -10,7 +10,7 @@
 <style>
 :root{color-scheme:dark;--bg:#100d1c;--panel:#1b1628;--line:#3a2a4d;--pink:#ef9bd2;--purple:#b49aff;--muted:#c0b5ce}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:30px 16px;background:radial-gradient(ellipse at 50% -10%,#482b5b 0,transparent 58%),var(--bg);color:#fff;font-family:"Vazirmatn",Tahoma,sans-serif}
-main{width:min(100%,520px);margin:0 auto}.brand{text-align:center;margin:14px 0 25px}.brand small{color:var(--pink);letter-spacing:3px;font:700 11px Arial}.brand h1{font-size:clamp(36px,9vw,50px);font-weight:800;letter-spacing:1px;margin:9px 0 2px}.brand p{margin:0;color:var(--muted);font-size:14px}
+main{width:min(100%,520px);margin:0 auto}.brand{text-align:center;margin:14px 0 25px}.brand-logo{display:block;width:132px;height:132px;object-fit:contain;margin:0 auto 12px;filter:drop-shadow(0 8px 22px #9b42ff66)}.brand small{color:var(--pink);letter-spacing:3px;font:700 11px Arial}.brand h1{font-size:clamp(36px,9vw,50px);font-weight:800;letter-spacing:1px;margin:9px 0 2px}.brand p{margin:0;color:var(--muted);font-size:14px}
 .panel{background:linear-gradient(150deg,#241b34,#171221);border:1px solid var(--line);border-radius:24px;padding:20px;box-shadow:0 24px 70px #0007}.section-title{font-size:13px;font-weight:700;color:var(--muted);margin:0 0 13px}
 .apps{display:flex;flex-direction:column;gap:11px}
 .app-button{display:flex;align-items:center;gap:13px;width:100%;min-height:76px;padding:13px 15px;border:1px solid #49365e;border-radius:17px;background:#251d35;color:#fff;text-align:right;font:inherit;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
@@ -24,7 +24,7 @@ main{width:min(100%,520px);margin:0 auto}.brand{text-align:center;margin:14px 0 
 </head>
 <body>
 <main>
-<header class="brand"><small>SUBSCRIPTION CENTER</small><h1>VPN <span style="color:var(--pink)">SUB</span></h1><p>برنامه‌ات رو انتخاب کن و راهنمای نصب رو ببین</p></header>
+<header class="brand"><img class="brand-logo" src="assets/sub-logo.svg" alt="SUB logo"><small>SUBSCRIPTION CENTER</small><h1>VPN <span style="color:var(--pink)">SUB</span></h1><p>برنامه‌ات رو انتخاب کن و راهنمای نصب رو ببین</p></header>
 <section class="panel">
 <p class="section-title">۱. انتخاب برنامه</p>
 <div class="apps">
