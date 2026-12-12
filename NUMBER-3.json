@@ -1,0 +1,277 @@
+{
+  "endpoints": [
+    {
+      "type": "wireguard",
+      "tag": "DE-Gaming § 104",
+      "mtu": 1280,
+      "address": "10.64.24.188/32",
+      "private_key": "aApYPB3zRyMU3QaO7HMDzqRBzQ5Yz+LDjs+6LaMyQ3I=",
+      "peers": [
+        {
+          "address": "wgde1.simplan.ir",
+          "port": 51820,
+          "public_key": "jPAWIHAKdW53mgAAIthdEomb49oNJB3/U5K51SDSyns=",
+          "allowed_ips": [
+            "1.0.0.0/8",
+            "2.0.0.0/7",
+            "4.0.0.0/6",
+            "8.0.0.0/7",
+            "11.0.0.0/8",
+            "12.0.0.0/6",
+            "16.0.0.0/4",
+            "32.0.0.0/3",
+            "64.0.0.0/3",
+            "96.0.0.0/6",
+            "100.0.0.0/10",
+            "100.128.0.0/9",
+            "101.0.0.0/8",
+            "102.0.0.0/7",
+            "104.0.0.0/5",
+            "112.0.0.0/4",
+            "128.0.0.0/3",
+            "160.0.0.0/5",
+            "168.0.0.0/6",
+            "172.0.0.0/12",
+            "172.32.0.0/11",
+            "172.64.0.0/10",
+            "172.128.0.0/9",
+            "173.0.0.0/8",
+            "174.0.0.0/7",
+            "176.0.0.0/4",
+            "192.0.0.0/9",
+            "192.128.0.0/11",
+            "192.160.0.0/13",
+            "192.169.0.0/16",
+            "192.170.0.0/15",
+            "192.172.0.0/14",
+            "192.176.0.0/12",
+            "192.192.0.0/10",
+            "193.0.0.0/8",
+            "194.0.0.0/7",
+            "196.0.0.0/6",
+            "200.0.0.0/5",
+            "208.0.0.0/4",
+            "::/0"
+          ],
+          "persistent_keepalive_interval": 11
+        }
+      ],
+      "noise": {
+        "fake_packet": {
+          "enabled": true,
+          "count": "2-10",
+          "size": "30-50",
+          "delay": "30-50",
+          "mode": "m4"
+        }
+      }
+    },
+    {
+      "type": "wireguard",
+      "tag": "DE-Gaming 2 § 105",
+      "mtu": 1280,
+      "address": "10.64.24.188/32",
+      "private_key": "aApYPB3zRyMU3QaO7HMDzqRBzQ5Yz+LDjs+6LaMyQ3I=",
+      "peers": [
+        {
+          "address": "wgde2.simplan.ir",
+          "port": 51821,
+          "public_key": "jPAWIHAKdW53mgAAIthdEomb49oNJB3/U5K51SDSyns=",
+          "allowed_ips": [
+            "1.0.0.0/8",
+            "2.0.0.0/7",
+            "4.0.0.0/6",
+            "8.0.0.0/7",
+            "11.0.0.0/8",
+            "12.0.0.0/6",
+            "16.0.0.0/4",
+            "32.0.0.0/3",
+            "64.0.0.0/3",
+            "96.0.0.0/6",
+            "100.0.0.0/10",
+            "100.128.0.0/9",
+            "101.0.0.0/8",
+            "102.0.0.0/7",
+            "104.0.0.0/5",
+            "112.0.0.0/4",
+            "128.0.0.0/3",
+            "160.0.0.0/5",
+            "168.0.0.0/6",
+            "172.0.0.0/12",
+            "172.32.0.0/11",
+            "172.64.0.0/10",
+            "172.128.0.0/9",
+            "173.0.0.0/8",
+            "174.0.0.0/7",
+            "176.0.0.0/4",
+            "192.0.0.0/9",
+            "192.128.0.0/11",
+            "192.160.0.0/13",
+            "192.169.0.0/16",
+            "192.170.0.0/15",
+            "192.172.0.0/14",
+            "192.176.0.0/12",
+            "192.192.0.0/10",
+            "193.0.0.0/8",
+            "194.0.0.0/7",
+            "196.0.0.0/6",
+            "200.0.0.0/5",
+            "208.0.0.0/4",
+            "::/0"
+          ],
+          "persistent_keepalive_interval": 11
+        }
+      ],
+      "noise": {
+        "fake_packet": {
+          "enabled": true,
+          "count": "2-10",
+          "size": "30-50",
+          "delay": "30-50",
+          "mode": "m4"
+        }
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "shadowsocks",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 20",
+      "server": "8.209.110.244",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 21",
+      "server": "62.60.217.179",
+      "server_port": 5201,
+      "method": "chacha20-ietf-poly1305",
+      "password": "BNDtU91x8eOgexH9fnkWAA=="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 22",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 23",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 24",
+      "server": "8.209.110.244",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "vmess",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 25",
+      "server": "169.197.141.159",
+      "server_port": 443,
+      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+      "security": "auto",
+      "authenticated_length": true,
+      "tls": {
+        "enabled": true,
+        "server_name": "avgobeat.org",
+        "alpn": "http/1.1",
+        "ech": {
+          "enabled": true
+        }
+      },
+      "packet_encoding": "xudp",
+      "transport": {
+        "type": "ws",
+        "path": "/linkvws",
+        "headers": {
+          "Host": "avgobeat.org"
+        },
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality&encryption=none&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&host=technolife.com&headerType=http&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=896ca4#@DAILY_VPNNN > کانفیگ رایگان § 26",
+      "server": "62.60.217.179",
+      "server_port": 5201,
+      "method": "chacha20-ietf-poly1305",
+      "password": "BNDtU91x8eOgexH9fnkWAA=="
+    },
+    {
+      "type": "vless",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 27",
+      "server": "179.254.115.194",
+      "server_port": 8443,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oxaeprivett.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "randomized"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc",
+          "short_id": "fbcbe39a1765a63d"
+        }
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 28",
+      "server": "ch4.timingsupport.ir",
+      "server_port": 29004,
+      "uuid": "9eb74f46-a4d2-4776-8298-35b6dbb218e4",
+      "tls": {
+        "enabled": true,
+        "server_name": "chtls.timingsupport.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "xhttp",
+        "mode": "auto",
+        "host": "chtls.timingsupport.ir"
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "@DAILY_VPNNN > کانفیگ رایگان § 29",
+      "server": "portal-usa.peregrine-sub.net",
+      "server_port": 25037,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "portal-usa.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw",
+          "short_id": "c25cd373738c2b47"
+        }
+      },
+      "packet_encoding": "xudp"
+    }
+  ]
+}
