@@ -28,21 +28,21 @@ main{width:min(100%,520px);margin:0 auto}.brand{text-align:center;margin:14px 0 
 <section class="panel">
 <p class="section-title">۱. انتخاب برنامه</p>
 <div class="apps">
-<button class="app-button" id="v2rayn" type="button"><span class="symbol">N</span><span class="details"><span class="app-name">v2rayN</span><span class="app-desc">ویندوز · کپی لینک اشتراک</span></span><span class="arrow">‹</span></button>
-<button class="app-button" id="v2rayng" type="button"><span class="symbol">NG</span><span class="details"><span class="app-name">v2rayNG</span><span class="app-desc">اندروید · کپی لینک اشتراک</span></span><span class="arrow">‹</span></button>
+<button class="app-button" id="v2rayn" type="button"><span class="symbol">N</span><span class="details"><span class="app-name">v2rayN</span><span class="app-desc">ویندوز · کپی اشتراک و راهنمای افزودن</span></span><span class="arrow">‹</span></button>
+<button class="app-button" id="v2rayng" type="button"><span class="symbol">NG</span><span class="details"><span class="app-name">v2rayNG</span><span class="app-desc">اندروید · افزودن مستقیم به برنامه</span></span><span class="arrow">‹</span></button>
 <button class="app-button" id="hiddify" type="button"><span class="symbol">H</span><span class="details"><span class="app-name">Hiddify</span><span class="app-desc">بازکردن مستقیم صفحه افزودن پروفایل</span></span><span class="arrow">‹</span></button>
-<button class="app-button" id="happ" type="button"><span class="symbol">Ha</span><span class="details"><span class="app-name">Happ</span><span class="app-desc">کپی لینک اشتراک برای افزودن در برنامه</span></span><span class="arrow">‹</span></button>
+<button class="app-button" id="happ" type="button"><span class="symbol">Ha</span><span class="details"><span class="app-name">Happ</span><span class="app-desc">افزودن مستقیم اشتراک به برنامه</span></span><span class="arrow">‹</span></button>
 </div>
 <div class="guide">
 <h2>۲. راهنمای نصب و تأیید داخل برنامه</h2>
 <ol>
 <li><strong>اول برنامه را نصب کن:</strong> نسخه رسمی و سازگار با دستگاهت را از وب‌سایت یا فروشگاه رسمی همان برنامه بگیر و باز کن.</li>
-<li><strong>روی نام برنامه در همین صفحه بزن:</strong> لینک اشتراک مربوط به آن برنامه کپی می‌شود؛ برای Hiddify، خود برنامه با صفحه افزودن پروفایل باز می‌شود.</li>
+<li><strong>روی نام برنامه در همین صفحه بزن:</strong> برای v2rayNG، Happ و Hiddify تلاش می‌شود اشتراک مستقیم به برنامه ارسال شود؛ برای v2rayN لینک کپی و راهنمای افزودن نمایش داده می‌شود.</li>
 <li><strong>اگر لینک کپی شد:</strong> داخل برنامه بخش افزودن سرور یا Subscription را باز کن، گزینه افزودن از لینک/URL را انتخاب و لینک کپی‌شده را جای‌گذاری کن.</li>
 <li><strong>تأیید نهایی:</strong> دکمه Add، Import، Save یا تأیید را در خود برنامه بزن. اگر پیام اجازه افزودن پروفایل نمایش داده شد، فقط در صورت اطمینان از منبع، تأییدش کن.</li>
 <li><strong>اتصال:</strong> بعد از اضافه‌شدن، یکی از سرورها را انتخاب و دکمه اتصال را بزن. موفقیت اتصال باید داخل خود برنامه نمایش داده شود.</li>
 </ol>
-<div class="tip">نکته: در v2rayN معمولاً لینک را از بخش Subscription Group و سپس Update می‌خوانند. در v2rayNG از بخش Subscription و افزودن لینک استفاده کن. نام گزینه‌ها ممکن است با نسخه برنامه فرق کند. برای Happ از گزینه افزودن کانفیگ/اشتراک با URL استفاده کن.</div>
+<div class="tip">نکته: در v2rayN لینک کپی می‌شود؛ از Subscription Group → Subscription Group Settings یک گروه بساز، لینک را در Address وارد و سپس Update کن. در v2rayNG از بخش Subscription و افزودن لینک استفاده کن. نام گزینه‌ها ممکن است با نسخه برنامه فرق کند. برای Happ از گزینه افزودن کانفیگ/اشتراک با URL استفاده کن.</div>
 </div>
 <div class="status" id="status" role="status" aria-live="polite"></div>
 </section>
@@ -51,15 +51,36 @@ main{width:min(100%,520px);margin:0 auto}.brand{text-align:center;margin:14px 0 
 <script>
 const V2RAY_SUB="https://raw.githubusercontent.com/Emadreza0901/HIDDIFY/main/NUMBER%201%20V2RAY.txt";
 const HIDDIFY_SUB="https://raw.githubusercontent.com/Emadreza0901/HIDDIFY/main/NUMBER%201.json";
+const PROFILE_NAME="VPN_FREE-:-@DAILY_VPNNN";
 const statusBox=document.getElementById("status");
 function showStatus(t){statusBox.textContent=t}
-async function copySubscription(app){
- try{await navigator.clipboard.writeText(V2RAY_SUB);showStatus("لینک اشتراک کپی شد؛ حالا آن را داخل "+app+" وارد کن.")}
- catch(e){window.prompt("لینک اشتراک را کپی کن:",V2RAY_SUB);showStatus("لینک اشتراک برای کپی‌کردن نمایش داده شد.")}
+function enc(s){return encodeURIComponent(s)}
+async function copyFallback(text){
+ try{await navigator.clipboard.writeText(text);return true}
+ catch(e){const t=document.createElement("textarea");t.value=text;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();const ok=document.execCommand("copy");t.remove();return ok}
 }
-document.getElementById("v2rayn").addEventListener("click",()=>copySubscription("v2rayN"));
-document.getElementById("v2rayng").addEventListener("click",()=>copySubscription("v2rayNG"));
-document.getElementById("happ").addEventListener("click",()=>copySubscription("Happ"));
-document.getElementById("hiddify").addEventListener("click",()=>{showStatus("در Hiddify صفحه افزودن پروفایل را بررسی و در صورت اطمینان تأیید کن.");location.href="hiddify://import/"+HIDDIFY_SUB+"#VPN_FREE-:-@DAILY_VPNNN"});
+async function launchOrCopy(app,url){
+ const copied=await copyFallback(url);
+ showStatus(copied?"در حال بازکردن "+app+"؛ اگر برنامه باز نشد، لینک کپی شده را در آن وارد کن.":"امکان کپی خودکار نبود؛ لینک اشتراک را از راهنمای صفحه وارد کن.");
+}
+document.getElementById("v2rayn").addEventListener("click",async()=>{
+ await launchOrCopy("v2rayN",V2RAY_SUB);
+ // v2rayN desktop has no reliably documented universal subscription-import URI; open app manually after copying.
+});
+document.getElementById("v2rayng").addEventListener("click",async()=>{
+ const deep="v2rayng://install-sub?url="+enc(V2RAY_SUB);
+ showStatus("در حال ارسال اشتراک به v2rayNG…");
+ location.href=deep;
+ setTimeout(()=>showStatus("اگر v2rayNG باز نشد، لینک اشتراک را از کلیپ‌بورد در Subscription Settings وارد کن."),1600);
+});
+document.getElementById("happ").addEventListener("click",()=>{
+ showStatus("در حال ارسال اشتراک به Happ…");
+ location.href="happ://add/"+V2RAY_SUB;
+ setTimeout(()=>showStatus("اگر Happ باز نشد، لینک را در برنامه از گزینه افزودن اشتراک وارد کن."),1600);
+});
+document.getElementById("hiddify").addEventListener("click",()=>{
+ showStatus("در حال بازکردن Hiddify؛ درخواست افزودن پروفایل را داخل برنامه تأیید کن.");
+ location.href="hiddify://import/"+HIDDIFY_SUB+"#"+enc(PROFILE_NAME);
+});
 </script>
 </body></html>
