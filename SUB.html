@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d1c">
+<title>SUB | VPN</title>
+<style>
+:root{color-scheme:dark;--bg:#100d1c;--panel:#1a1529;--line:#342747;--pink:#f08acb;--purple:#a78bfa;--muted:#b9aecb}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#39204c 0,transparent 55%),var(--bg);color:#fff;font-family:Tahoma,Arial,sans-serif;display:grid;place-items:center;padding:24px}
+main{width:min(100%,560px)}.brand{text-align:center;margin-bottom:26px}.brand small{color:var(--pink);letter-spacing:4px;font:700 12px Arial}.brand h1{font-size:clamp(34px,8vw,52px);margin:10px 0 8px;letter-spacing:2px}.brand p{color:var(--muted);margin:0;font-size:14px}
+.card{background:linear-gradient(145deg,#211a32,#171222);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 24px 70px #0007}
+.label{font-size:12px;color:var(--muted);margin:0 0 14px}.apps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{border:1px solid #49345d;background:#251c37;color:white;border-radius:16px;padding:17px 14px;min-height:82px;text-align:right;font:inherit;cursor:pointer;transition:.18s}
+button:hover{transform:translateY(-2px);border-color:var(--pink);background:#30213f}button:active{transform:scale(.98)}
+.app{display:block;font-weight:700;font-size:16px}.sub{display:block;color:var(--muted);font-size:11px;margin-top:7px}
+.symbol{display:inline-grid;place-items:center;width:29px;height:29px;border-radius:9px;background:#563b6b;color:#fff;margin-left:8px;font:700 13px Arial}
+.note{font-size:12px;color:var(--muted);line-height:1.9;margin:17px 2px 0}.toast{min-height:22px;text-align:center;color:#f4b9e2;font-size:12px;margin-top:13px}
+footer{text-align:center;color:#716780;font-size:11px;margin-top:18px}
+@media(max-width:370px){.apps{grid-template-columns:1fr}.card{padding:16px}}
+</style>
+</head>
+<body>
+<main>
+<header class="brand"><small>SUBSCRIPTION CENTER</small><h1>VPN <span style="color:var(--pink)">SUB</span></h1><p>برنامه موردنظرت رو انتخاب کن</p></header>
+<section class="card">
+<p class="label">انتخاب برنامه</p>
+<div class="apps">
+<button type="button" id="v2rayn"><span class="app"><i class="symbol">N</i>v2rayN</span><span class="sub">Windows · کپی لینک اشتراک</span></button>
+<button type="button" id="v2rayng"><span class="app"><i class="symbol">NG</i>v2rayNG</span><span class="sub">Android · افزودن اشتراک</span></button>
+<button type="button" id="hiddify"><span class="app"><i class="symbol">H</i>Hiddify</span><span class="sub">افزودن مستقیم پروفایل</span></button>
+<button type="button" id="happ"><span class="app"><i class="symbol">Ha</i>Happ</span><span class="sub">افزودن اشتراک</span></button>
+</div>
+<p class="note">برای v2rayN لینک کپی می‌شود؛ آن را در بخش Subscription Group اضافه کن. در برنامه‌های دیگر، اگر لینک مستقیم باز نشد، لینک اشتراک را کپی و از داخل برنامه وارد کن.</p>
+<div class="toast" id="status" role="status" aria-live="polite"></div>
+</section>
+<footer>SUB · Emadreza0901</footer>
+</main>
+<script>
+const V2RAY_SUB = "https://raw.githubusercontent.com/Emadreza0901/HIDDIFY/main/NUMBER%201%20V2RAY.txt";
+const HIDDIFY_SUB = "https://raw.githubusercontent.com/Emadreza0901/HIDDIFY/main/NUMBER%201.json";
+const statusBox = document.getElementById("status");
+function status(message){statusBox.textContent=message}
+async function copySub(){
+ try{await navigator.clipboard.writeText(V2RAY_SUB);status("لینک اشتراک کپی شد؛ در v2rayN اضافه‌اش کن.")}
+ catch(e){window.prompt("لینک اشتراک را کپی کن:",V2RAY_SUB);status("لینک اشتراک آماده کپی است.")}
+}
+document.getElementById("v2rayn").addEventListener("click",copySub);
+document.getElementById("v2rayng").addEventListener("click",()=>{location.href="v2rayng://install-sub?url="+encodeURIComponent(V2RAY_SUB);status("در صورت بازنشدن برنامه، لینک اشتراک را دستی اضافه کن.")});
+document.getElementById("hiddify").addEventListener("click",()=>{location.href="hiddify://import/"+HIDDIFY_SUB+"#VPN_FREE-:-@DAILY_VPNNN";status("در Hiddify افزودن پروفایل را تأیید کن.")});
+document.getElementById("happ").addEventListener("click",()=>{location.href="happ://add/"+V2RAY_SUB;status("اگر Happ باز نشد، لینک اشتراک را داخل برنامه وارد کن.")});
+</script>
+</body>
+</html>
