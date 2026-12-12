@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#50d8ff"/><stop offset=".55" stop-color="#087bff"/><stop offset="1" stop-color="#1736a8"/></linearGradient><radialGradient id="dark"><stop stop-color="#152a47"/><stop offset="1" stop-color="#070d18"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="640" height="640" rx="120" fill="url(#dark)"/>
+<circle cx="320" cy="270" r="190" fill="none" stroke="url(#b)" stroke-width="13" filter="url(#glow)"/>
+<circle cx="320" cy="270" r="151" fill="#0b1728" stroke="#8bdfff" stroke-width="4"/>
+<ellipse cx="320" cy="270" rx="74" ry="151" fill="none" stroke="#3b9eff" stroke-width="5"/>
+<path d="M170 270h300M204 190c75 45 157 45 232 0M204 350c75-45 157-45 232 0" fill="none" stroke="#3b9eff" stroke-width="5" opacity=".75"/>
+<path d="m177 270 285-112c16-6 28 4 22 22l-49 230c-4 18-16 22-30 12l-76-57-42 41c-9 9-17 8-20-5l-20-81-70-22c-20-6-20-20 0-28Z" fill="url(#b)" stroke="#d7f6ff" stroke-width="8" stroke-linejoin="round"/>
+<path d="m267 359 18-81 144-91-173 113" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 482h424" stroke="#1b9dff" stroke-width="5" opacity=".7"/>
+<text x="320" y="545" font-family="Arial,sans-serif" font-size="58" font-weight="900" text-anchor="middle" fill="#fff" letter-spacing="5">DAILY VPN</text>
+</svg>
