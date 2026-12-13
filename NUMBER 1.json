@@ -136,7 +136,7 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 0",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 0",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -144,7 +144,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 1",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 1",
       "server": "185.176.204.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -152,7 +152,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 2",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 2",
       "server": "leviko-gb4611.shopingggg.ir",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -160,7 +160,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 3",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 3",
       "server": "82.38.31.202",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -168,7 +168,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 4",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 4",
       "server": "82.38.31.206",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -176,7 +176,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 5",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 5",
       "server": "62.60.217.179",
       "server_port": 5201,
       "method": "chacha20-ietf-poly1305",
@@ -184,7 +184,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 6",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 6",
       "server": "82.38.31.214",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -192,7 +192,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 7",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 7",
       "server": "47.254.148.169",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -200,7 +200,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 8",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 8",
       "server": "172.236.252.162",
       "server_port": 443,
       "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
@@ -210,7 +210,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 9",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 9",
       "server": "8.211.51.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -218,7 +218,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 10",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 10",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -226,7 +226,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 11",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 11",
       "server": "104.18.13.178",
       "server_port": 443,
       "uuid": "326145ce-3a76-410d-9c40-6b1e0efcc3e8",
@@ -244,7 +244,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@104.18.13.178:443?path=/\u0026security=tls\u0026encryption=none\u0026type=ws\u0026allowInsecure=0\u0026sni=kfz.enzonic.dev#@V2rayNGVPN \u003e کانفیگ رایگان § 12",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@104.18.13.178:443?path=/&security=tls&encryption=none&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#@V2rayNGVPN > کانفیگ رایگان § 12",
       "server": "8.209.65.214",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -252,7 +252,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 13",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 13",
       "server": "129.146.143.80",
       "server_port": 48111,
       "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177",
@@ -262,7 +262,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 14",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 14",
       "server": "8.209.65.214",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -270,7 +270,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 15",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 15",
       "server": "8.211.51.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -278,7 +278,7 @@
     },
     {
       "type": "socks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 16",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 16",
       "server": "72.57.228.87",
       "server_port": 62000,
       "username": "UBXich0K",
@@ -286,7 +286,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 17",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 17",
       "server": "169.197.141.159",
       "server_port": 443,
       "uuid": "ee716238-0808-4db5-a6be-145dab475114",
@@ -312,7 +312,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 18",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 18",
       "server": "85.137.249.92",
       "server_port": 443,
       "uuid": "a4b069f8-c87a-424a-a196-46743963f06c",
@@ -338,7 +338,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 19",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 19",
       "server": "67.220.95.3",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -348,7 +348,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 20",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 20",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -356,7 +356,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 21",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 21",
       "server": "62.60.217.179",
       "server_port": 5201,
       "method": "chacha20-ietf-poly1305",
@@ -364,7 +364,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 22",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 22",
       "server": "141.98.101.178",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -372,7 +372,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 23",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 23",
       "server": "141.98.101.178",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -380,7 +380,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 24",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 24",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -388,7 +388,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 25",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 25",
       "server": "169.197.141.159",
       "server_port": 443,
       "uuid": "ee716238-0808-4db5-a6be-145dab475114",
@@ -414,7 +414,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality\u0026encryption=none\u0026pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY\u0026host=technolife.com\u0026headerType=http\u0026fp=chrome\u0026type=tcp\u0026sni=www.cloudflare.com\u0026sid=896ca4#@V2rayNGVPN \u003e کانفیگ رایگان § 26",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality&encryption=none&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&host=technolife.com&headerType=http&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=896ca4#@V2rayNGVPN > کانفیگ رایگان § 26",
       "server": "62.60.217.179",
       "server_port": 5201,
       "method": "chacha20-ietf-poly1305",
@@ -422,7 +422,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 27",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 27",
       "server": "179.254.115.194",
       "server_port": 8443,
       "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
@@ -444,7 +444,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 28",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 28",
       "server": "ch4.timingsupport.ir",
       "server_port": 29004,
       "uuid": "9eb74f46-a4d2-4776-8298-35b6dbb218e4",
@@ -465,7 +465,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 29",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 29",
       "server": "portal-usa.peregrine-sub.net",
       "server_port": 25037,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
@@ -487,7 +487,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 30",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 30",
       "server": "8.209.65.214",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -495,7 +495,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 31",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 31",
       "server": "de-fra-2.opentun.net",
       "server_port": 443,
       "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
@@ -517,7 +517,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 32",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 32",
       "server": "196.240.5.25",
       "server_port": 443,
       "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
@@ -539,7 +539,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 33",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 33",
       "server": "8.211.51.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -547,7 +547,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 34",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 34",
       "server": "169.197.141.159",
       "server_port": 443,
       "uuid": "ee716238-0808-4db5-a6be-145dab475114",
@@ -573,7 +573,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 35",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 35",
       "server": "8.209.67.81",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -581,7 +581,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 36",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 36",
       "server": "13.143.185.101",
       "server_port": 443,
       "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
@@ -599,7 +599,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#@V2rayNGVPN \u003e کانفیگ رایگان § 37",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#@V2rayNGVPN > کانفیگ رایگان § 37",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -607,7 +607,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 38",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 38",
       "server": "foriran.captain-na.com",
       "server_port": 49448,
       "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
@@ -634,7 +634,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 39",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 39",
       "server": "67.220.95.3",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -644,7 +644,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 40",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 40",
       "server": "196.198.111.230",
       "server_port": 8443,
       "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
@@ -661,7 +661,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 41",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 41",
       "server": "8.209.67.81",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -669,7 +669,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 42",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 42",
       "server": "55661dt.nl9.hopnode.icu",
       "server_port": 443,
       "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
@@ -690,7 +690,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 43",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 43",
       "server": "82.38.31.202",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -698,7 +698,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 44",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 44",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -706,7 +706,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=/ws\u0026security=tls\u0026encryption=none\u0026type=ws\u0026allowInsecure=0\u0026sni=res.plumstatic.com#@V2rayNGVPN \u003e کانفیگ رایگان § 45",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=/ws&security=tls&encryption=none&type=ws&allowInsecure=0&sni=res.plumstatic.com#@V2rayNGVPN > کانفیگ رایگان § 45",
       "server": "47.254.148.169",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -714,7 +714,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 46",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 46",
       "server": "23.162.200.198",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -724,7 +724,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 47",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 47",
       "server": "129.146.77.248",
       "server_port": 39495,
       "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
@@ -739,7 +739,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 48",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 48",
       "server": "38.110.1.246",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -749,7 +749,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 49",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 49",
       "server": "55661dt.nl9.hopnode.icu",
       "server_port": 443,
       "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
@@ -770,7 +770,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#@V2rayNGVPN \u003e کانفیگ رایگان § 50",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#@V2rayNGVPN > کانفیگ رایگان § 50",
       "server": "82.38.31.202",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -778,7 +778,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 51",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 51",
       "server": "129.146.77.248",
       "server_port": 39495,
       "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
@@ -793,7 +793,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 52",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 52",
       "server": "38.110.1.246",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -803,7 +803,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 53",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 53",
       "server": "82.38.31.202",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -811,7 +811,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 54",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 54",
       "server": "55661dt.nl9.hopnode.icu",
       "server_port": 443,
       "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
@@ -832,7 +832,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 55",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 55",
       "server": "82.38.31.61",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -840,7 +840,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 56",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 56",
       "server": "82.38.31.176",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -848,7 +848,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 57",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 57",
       "server": "82.38.31.214",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -856,7 +856,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 58",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 58",
       "server": "82.38.31.46",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -864,7 +864,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 59",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 59",
       "server": "82.38.31.157",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -872,7 +872,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 60",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 60",
       "server": "82.38.31.35",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -880,7 +880,7 @@
     },
     {
       "type": "socks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 61",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 61",
       "server": "72.57.228.87",
       "server_port": 62000,
       "username": "UBXich0K",
@@ -888,7 +888,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 62",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 62",
       "server": "8.209.81.101",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -896,7 +896,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 63",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 63",
       "server": "141.98.101.178",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -904,7 +904,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 64",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 64",
       "server": "129.146.143.80",
       "server_port": 48111,
       "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177",
@@ -914,7 +914,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 65",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 65",
       "server": "104.18.13.178",
       "server_port": 443,
       "uuid": "326145ce-3a76-410d-9c40-6b1e0efcc3e8",
@@ -932,7 +932,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: socks://VUJYaWNoMEs6VnZVQUZpMkU=@72.57.228.87:62000#@V2rayNGVPN \u003e کانفیگ رایگان § 66",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: socks://VUJYaWNoMEs6VnZVQUZpMkU=@72.57.228.87:62000#@V2rayNGVPN > کانفیگ رایگان § 66",
       "server": "kfz.enzonic.dev",
       "server_port": 443,
       "uuid": "326145ce-3a76-410d-9c40-6b1e0efcc3e8",
@@ -950,7 +950,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 67",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 67",
       "server": "fi1.detectivegame.world",
       "server_port": 8010,
       "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
@@ -973,7 +973,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 68",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 68",
       "server": "8.211.51.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -981,7 +981,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 69",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 69",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
@@ -989,7 +989,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 70",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 70",
       "server": "141.98.101.178",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -997,7 +997,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 71",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 71",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1005,7 +1005,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 72",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 72",
       "server": "47.254.148.169",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1013,7 +1013,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 73",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 73",
       "server": "8.209.110.244",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1021,7 +1021,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 74",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 74",
       "server": "85.137.249.92",
       "server_port": 443,
       "uuid": "a4b069f8-c87a-424a-a196-46743963f06c",
@@ -1047,7 +1047,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 75",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 75",
       "server": "104.18.12.178",
       "server_port": 443,
       "uuid": "326145ce-3a76-410d-9c40-6b1e0efcc3e8",
@@ -1065,7 +1065,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 76",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 76",
       "server": "8.211.51.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1073,7 +1073,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=/lv\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026fp=firefox\u0026type=xhttp\u0026allowInsecure=0\u0026sni=96c7d0b7.ferrin.uk#@V2rayNGVPN \u003e کانفیگ رایگان § 77",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:16 ب.ظ] YUKI: vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=/lv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#@V2rayNGVPN > کانفیگ رایگان § 77",
       "server": "8.209.81.101",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1081,7 +1081,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 78",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 78",
       "server": "de-fra-2.opentun.net",
       "server_port": 8443,
       "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
@@ -1109,7 +1109,7 @@
     },
     {
       "type": "socks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 79",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 79",
       "server": "72.57.228.87",
       "server_port": 62000,
       "username": "UBXich0K",
@@ -1117,7 +1117,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 80",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 80",
       "server": "129.146.143.80",
       "server_port": 48111,
       "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177",
@@ -1127,7 +1127,7 @@
     },
     {
       "type": "vmess",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 81",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 81",
       "server": "129.146.77.248",
       "server_port": 39495,
       "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
@@ -1142,7 +1142,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 82",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 82",
       "server": "res.plumstatic.com",
       "server_port": 443,
       "uuid": "397ed0a1-5afd-472b-b3d8-3112146bceef",
@@ -1160,7 +1160,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 83",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 83",
       "server": "82.38.31.198",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -1168,7 +1168,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 84",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 84",
       "server": "82.38.31.165",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -1176,7 +1176,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 85",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 85",
       "server": "82.38.31.157",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -1184,7 +1184,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 86",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 86",
       "server": "kfz.enzonic.dev",
       "server_port": 443,
       "uuid": "326145ce-3a76-410d-9c40-6b1e0efcc3e8",
@@ -1202,7 +1202,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 87",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 87",
       "server": "8.209.65.214",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1210,7 +1210,7 @@
     },
     {
       "type": "vless",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان § 88",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 88",
       "server": "fi1.detectivegame.world",
       "server_port": 8010,
       "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
@@ -1233,7 +1233,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "@V2rayNGVPN \u003e کانفیگ رایگان\n[18/09/1405 07:20 ب.ظ] YUKI: vless://42b9d6b7-e50a-4a7b-b85f-2169e54f8eb0@d1.ge3.fluxora.ir:2436?encryption=none\u0026security=reality\u0026type=tcp\u0026headerType=none\u0026sni=tgju.org\u0026fp=edge\u0026pbk=zmqcaHqIZJfKGwM61QT19F8dP8BZzZrTKSu5BoAW6gA\u0026sid=ae913a7486be9be9#🇩🇪 mr_yuki_new_100 § 89",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان\n[18/09/1405 07:20 ب.ظ] YUKI: vless://42b9d6b7-e50a-4a7b-b85f-2169e54f8eb0@d1.ge3.fluxora.ir:2436?encryption=none&security=reality&type=tcp&headerType=none&sni=tgju.org&fp=edge&pbk=zmqcaHqIZJfKGwM61QT19F8dP8BZzZrTKSu5BoAW6gA&sid=ae913a7486be9be9#🇩🇪 mr_yuki_new_100 § 89",
       "server": "8.211.51.108",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
@@ -1421,7 +1421,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 Finland 2\n[18/09/1405 07:20 ب.ظ] YUKI: vless://42b9d6b7-e50a-4a7b-b85f-2169e54f8eb0@de3.sharecafe.ir:2433?encryption=none\u0026security=reality\u0026type=xhttp\u0026headerType=none\u0026path=/a7k9p2-aparat-xhttp?ed=2048\u0026host=aparat.com\u0026mode=auto\u0026extra={\"xmux\":{\"maxConcurrency\":16,\"cMaxReuseTimes\":128,\"cMaxLifetimeMs\":1800000,\"hMaxRequestTimes\":800,\"hMaxReusableSecs\":1800}}\u0026sni=aparat.com\u0026fp=edge\u0026pbk=QZE2pxLFdPCfeowBZXM02Z6A8Rx3b4r9mkmuOMWBFC8\u0026sid=b7e56c01a9d4f230#🇩🇪 Germany 3 § 96",
+      "tag": "🇫🇮 Finland 2\n[18/09/1405 07:20 ب.ظ] YUKI: vless://42b9d6b7-e50a-4a7b-b85f-2169e54f8eb0@de3.sharecafe.ir:2433?encryption=none&security=reality&type=xhttp&headerType=none&path=/a7k9p2-aparat-xhttp?ed=2048&host=aparat.com&mode=auto&extra={\"xmux\":{\"maxConcurrency\":16,\"cMaxReuseTimes\":128,\"cMaxLifetimeMs\":1800000,\"hMaxRequestTimes\":800,\"hMaxReusableSecs\":1800}}&sni=aparat.com&fp=edge&pbk=QZE2pxLFdPCfeowBZXM02Z6A8Rx3b4r9mkmuOMWBFC8&sid=b7e56c01a9d4f230#🇩🇪 Germany 3 § 96",
       "server": "de23.simplan.ir",
       "server_port": 2433,
       "uuid": "42b9d6b7-e50a-4a7b-b85f-2169e54f8eb0",
@@ -1626,7 +1626,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇱Albani (بدون تبلیغ)\n[18/09/1405 07:20 ب.ظ] YUKI: wireguard://aApYPB3zRyMU3QaO7HMDzqRBzQ5Yz+LDjs+6LaMyQ3I=@wgtr1.simplan.ir:51820/?publickey=jPAWIHAKdW53mgAAIthdEomb49oNJB3/U5K51SDSyns=\u0026address=10.64.24.188/32\u0026mtu=1280\u0026allowedips=1.0.0.0/8,2.0.0.0/7,4.0.0.0/6,8.0.0.0/7,11.0.0.0/8,12.0.0.0/6,16.0.0.0/4,32.0.0.0/3,64.0.0.0/3,96.0.0.0/6,100.0.0.0/10,100.128.0.0/9,101.0.0.0/8,102.0.0.0/7,104.0.0.0/5,112.0.0.0/4,128.0.0.0/3,160.0.0.0/5,168.0.0.0/6,172.0.0.0/12,172.32.0.0/11,172.64.0.0/10,172.128.0.0/9,173.0.0.0/8,174.0.0.0/7,176.0.0.0/4,192.0.0.0/9,192.128.0.0/11,192.160.0.0/13,192.169.0.0/16,192.170.0.0/15,192.172.0.0/14,192.176.0.0/12,192.192.0.0/10,193.0.0.0/8,194.0.0.0/7,196.0.0.0/6,200.0.0.0/5,208.0.0.0/4,::/0\u0026keepalive=11\u0026dns=8.8.8.8,8.8.4.4#TR-Gaming § 103",
+      "tag": "🇦🇱Albani (بدون تبلیغ)\n[18/09/1405 07:20 ب.ظ] YUKI: wireguard://aApYPB3zRyMU3QaO7HMDzqRBzQ5Yz+LDjs+6LaMyQ3I=@wgtr1.simplan.ir:51820/?publickey=jPAWIHAKdW53mgAAIthdEomb49oNJB3/U5K51SDSyns=&address=10.64.24.188/32&mtu=1280&allowedips=1.0.0.0/8,2.0.0.0/7,4.0.0.0/6,8.0.0.0/7,11.0.0.0/8,12.0.0.0/6,16.0.0.0/4,32.0.0.0/3,64.0.0.0/3,96.0.0.0/6,100.0.0.0/10,100.128.0.0/9,101.0.0.0/8,102.0.0.0/7,104.0.0.0/5,112.0.0.0/4,128.0.0.0/3,160.0.0.0/5,168.0.0.0/6,172.0.0.0/12,172.32.0.0/11,172.64.0.0/10,172.128.0.0/9,173.0.0.0/8,174.0.0.0/7,176.0.0.0/4,192.0.0.0/9,192.128.0.0/11,192.160.0.0/13,192.169.0.0/16,192.170.0.0/15,192.172.0.0/14,192.176.0.0/12,192.192.0.0/10,193.0.0.0/8,194.0.0.0/7,196.0.0.0/6,200.0.0.0/5,208.0.0.0/4,::/0&keepalive=11&dns=8.8.8.8,8.8.4.4#TR-Gaming § 103",
       "server": "albanifl.sharecafe.ir",
       "server_port": 2433,
       "uuid": "42b9d6b7-e50a-4a7b-b85f-2169e54f8eb0",
@@ -1658,6 +1658,198 @@
         }
       },
       "packet_encoding": "xudp"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 105",
+      "server": "82.38.31.186",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "socks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 106",
+      "server": "94.194.166.52",
+      "server_port": 42000,
+      "username": "userLRgK",
+      "password": "KsPAxZGn",
+      "version": "5"
+    },
+    {
+      "type": "vmess",
+      "tag": "@V2rayNGVPN > Ú©Ø§ÙÙÛÚ¯ Ø±Ø§ÛÚ¯Ø§Ù § 107",
+      "server": "172.111.146.64",
+      "server_port": 80,
+      "uuid": "05b8c783-7f59-47f9-9923-06a465679f6a",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 108",
+      "server": "82.38.31.187",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 109",
+      "server": "82.38.31.195",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 110",
+      "server": "82.38.31.218",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 111",
+      "server": "82.38.31.185",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 112",
+      "server": "82.38.31.193",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 113",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 114",
+      "server": "82.38.31.179",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 115",
+      "server": "82.38.31.198",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 116",
+      "server": "185.176.204.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "@V2rayNGVPN > Ú©Ø§ÙÙÛÚ¯ Ø±Ø§ÛÚ¯Ø§Ù § 117",
+      "server": "67.220.85.46",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 118",
+      "server": "193.29.139.168",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QCXDxuDlTTMD7jtgHUjIoj"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 119",
+      "server": "82.38.31.199",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 120",
+      "server": "82.38.31.189",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 121",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 122",
+      "server": "82.38.31.176",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "socks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 123",
+      "server": "72.57.228.30",
+      "server_port": 62000,
+      "username": "UBXich0K",
+      "password": "VvUAFi2E",
+      "version": "5"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 124",
+      "server": "82.38.31.220",
+      "server_port": 8080,
+      "method": "chacha20-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 125",
+      "server": "82.38.31.165",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 126",
+      "server": "141.98.101.182",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@V2rayNGVPN > کانفیگ رایگان § 127",
+      "server": "82.38.31.192",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
     }
   ]
 }
